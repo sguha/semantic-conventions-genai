@@ -1,0 +1,307 @@
+[
+ {
+  "scenario": "1 success",
+  "case": "prints a line",
+  "tool_call": "90905af32546b5b7",
+  "correlation_id": "a660c1c68b906603d8a6bf07c7343390-9fc3eba0ee11c8b3",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1268,
+  "exit_code": 0,
+  "error": null,
+  "outcome": "success",
+  "basis": "provider answer",
+  "client_ms": 536,
+  "witness": {
+   "file": "read",
+   "started": 1798690542.0911207,
+   "ended": 1798690542.093024,
+   "exit_code": 0
+  }
+ },
+ {
+  "scenario": "2 nonzero exit",
+  "case": "exits 7",
+  "tool_call": "9a7133402ff435ef",
+  "correlation_id": "68acba0ad2b1128ef68c04865d39cc44-b8dbc3beeaf9174d",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1274,
+  "exit_code": 7,
+  "error": null,
+  "outcome": "nonzero_exit",
+  "basis": "provider answer",
+  "client_ms": 202,
+  "witness": {
+   "file": "read",
+   "started": 1798690542.2018194,
+   "ended": 1798690542.2036388,
+   "exit_code": 7
+  }
+ },
+ {
+  "scenario": "3 timeout",
+  "case": "the client's connection has a 1 s limit",
+  "tool_call": "f9277297475b242f",
+  "correlation_id": "16a2ff5cddf530ab4a4ed6c8a5b70b30-f64f78e28263023c",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1280,
+  "exit_code": null,
+  "error": "TimeoutException",
+  "http_status": null,
+  "message": "Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these by passing 'timeout' or 'request_timeout' when making the request. Use '0' to disable the timeout.",
+  "outcome": "started_end_unknown",
+  "basis": "provider said it started",
+  "client_ms": 1002,
+  "asked_again": {
+   "exit_code": -1,
+   "error": null,
+   "same_pid": true,
+   "reason": "signal: killed"
+  },
+  "witness": {
+   "file": "read",
+   "started": 1798690542.4034703,
+   "ended": null,
+   "exit_code": null
+  }
+ },
+ {
+  "scenario": "3 timeout",
+  "case": "the sandbox's lifetime ends mid-run",
+  "tool_call": "962c3e1a950c2fc8",
+  "correlation_id": "7ddf55bd056dcbe0b0122fc79f47444e-c07718d29fad7598",
+  "sandbox_id": "i4cg3s9y3n8apo3x23t0g",
+  "pid": 1267,
+  "exit_code": null,
+  "error": "SandboxNotRunningException",
+  "http_status": null,
+  "message": "the connection to sandbox i4cg3s9y3n8apo3x23t0g ended before the stream completed: The sandbox was killed or reached its end of life while the request was in flight.",
+  "cause": "ConnectError",
+  "outcome": "started_end_unknown",
+  "basis": "provider said it started",
+  "client_ms": 8982,
+  "witness": {
+   "file": "sandbox gone"
+  }
+ },
+ {
+  "scenario": "4 refused before dispatch",
+  "case": "bad request",
+  "tool_call": "7891ebce41014858",
+  "correlation_id": "8f7cd8fb2de046915ff3db115aae9be3-bc41aea3cc2f29b8",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": null,
+  "exit_code": null,
+  "error": "InvalidArgumentException",
+  "http_status": null,
+  "message": "`shell` must start with the executable, e.g. `[\"/bin/sh\", \"-c\"]`. Omit `shell` to use the default `[\"/bin/bash\", \"-l\", \"-c\"]`.",
+  "outcome": "refused_before_dispatch",
+  "basis": "client refused the argument",
+  "client_ms": 0,
+  "witness": {
+   "file": "none"
+  }
+ },
+ {
+  "scenario": "4 refused before dispatch",
+  "case": "no such sandbox template",
+  "tool_call": "429283b878dd389e",
+  "correlation_id": "f6f8c63f2a218037a04799710339ffd7-a38a4f0c1ebb4842",
+  "sandbox_id": null,
+  "pid": null,
+  "exit_code": null,
+  "error": "SandboxException",
+  "http_status": 404,
+  "message": "404: template 'no-such-template-311' not found",
+  "outcome": "refused_before_dispatch",
+  "basis": "no sandbox, so no command sent",
+  "client_ms": 81,
+  "witness": null
+ },
+ {
+  "scenario": "5 interrupted after dispatch",
+  "case": "the sandbox is killed mid-run",
+  "tool_call": "c0ae11c5a6578cf3",
+  "correlation_id": "06c1e184295885ccb7a283ea2a951c91-b98a662cd2eb595f",
+  "sandbox_id": "ikwzicicr9hg2qtl3oa2u",
+  "pid": 1268,
+  "exit_code": null,
+  "error": "SandboxNotRunningException",
+  "http_status": null,
+  "message": "the connection to sandbox ikwzicicr9hg2qtl3oa2u ended before the stream completed: The sandbox was killed or reached its end of life while the request was in flight.",
+  "cause": "ConnectError",
+  "outcome": "started_end_unknown",
+  "basis": "provider said it started",
+  "client_ms": 3651,
+  "fault": null,
+  "witness": {
+   "file": "sandbox gone"
+  }
+ },
+ {
+  "scenario": "5 interrupted after dispatch",
+  "case": "the connection drops mid-run",
+  "tool_call": "5b6344a20d4a7596",
+  "correlation_id": "6c6959464da34d1827f4e8ef9cec2a5e-1bf30083629b91d7",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1284,
+  "exit_code": null,
+  "error": "ConnectError",
+  "http_status": null,
+  "message": "Error reading content: request or response body error: request or response body error: error reading a body from connection: peer closed connection without sending TLS close_notify: https://docs.rs/rustls/latest/rustls/manual/_03_howto/index.html#unexpected-eof",
+  "cause": "ReadError",
+  "outcome": "started_end_unknown",
+  "basis": "provider said it started",
+  "client_ms": 894,
+  "fault": {
+   "witness_just_before_the_cut": {
+    "file": "read",
+    "started": 1798690557.7856402,
+    "ended": null,
+    "exit_code": null
+   }
+  },
+  "asked_again": {
+   "exit_code": 5,
+   "error": null,
+   "same_pid": true,
+   "reason": "exit status 5"
+  },
+  "witness": {
+   "file": "read",
+   "started": 1798690557.7856402,
+   "ended": 1798690563.7895274,
+   "exit_code": 5
+  }
+ },
+ {
+  "scenario": "5 interrupted after dispatch",
+  "case": "the run finishes, its answer is lost",
+  "tool_call": "bd1813142de65100",
+  "correlation_id": "9ec79d429be6b1228b7cd372d809b688-a814e478f93f38f5",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1291,
+  "exit_code": null,
+  "error": "SandboxUnreachableException",
+  "http_status": null,
+  "message": "Error reading content: request or response body error: request or response body error: error reading a body from connection: peer closed connection without sending TLS close_notify: https://docs.rs/rustls/latest/rustls/manual/_03_howto/index.html#unexpected-eof: The sandbox could not be reached and ",
+  "cause": "ConnectError",
+  "outcome": "started_end_unknown",
+  "basis": "provider said it started",
+  "client_ms": 4131,
+  "fault": {
+   "witness_when_the_hold_began": {
+    "file": "read",
+    "started": 1798690564.483659,
+    "ended": null,
+    "exit_code": null
+   },
+   "bytes_held_back_and_dropped": 180
+  },
+  "asked_again": {
+   "exit_code": 6,
+   "error": null,
+   "same_pid": true,
+   "reason": "exit status 6"
+  },
+  "witness": {
+   "file": "read",
+   "started": 1798690564.483659,
+   "ended": 1798690567.4878128,
+   "exit_code": 6
+  }
+ },
+ {
+  "scenario": "6 several executions",
+  "case": "the sandbox is already gone",
+  "tool_call": "9cc9371563bb2a1b",
+  "correlation_id": "aee524dfe64b5c29dab99307d1a52277-190cd27917c06036",
+  "sandbox_id": "ikwzicicr9hg2qtl3oa2u",
+  "pid": null,
+  "exit_code": null,
+  "error": "SandboxNotRunningException",
+  "http_status": null,
+  "message": "The sandbox was not found: The sandbox was killed or reached its timeout. You can modify the sandbox timeout by passing 'timeout' when starting the sandbox or calling '.set_timeout' on the sandbox with the desired timeout.",
+  "outcome": "unknown",
+  "basis": "none",
+  "client_ms": 80,
+  "witness": {
+   "file": "sandbox gone"
+  }
+ },
+ {
+  "scenario": "6 several executions",
+  "case": "same command sent to a live sandbox",
+  "tool_call": "9cc9371563bb2a1b",
+  "correlation_id": "aee524dfe64b5c29dab99307d1a52277-5ee5d18c4d2f9415",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1298,
+  "exit_code": 0,
+  "error": null,
+  "outcome": "success",
+  "basis": "provider answer",
+  "client_ms": 80,
+  "witness": {
+   "file": "read",
+   "started": 1798690570.5526266,
+   "ended": 1798690570.5546665,
+   "exit_code": 0
+  }
+ },
+ {
+  "scenario": "6 several executions",
+  "case": "same command a second time on purpose",
+  "tool_call": "9cc9371563bb2a1b",
+  "correlation_id": "aee524dfe64b5c29dab99307d1a52277-536d3a08470df3f5",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1304,
+  "exit_code": 0,
+  "error": null,
+  "outcome": "success",
+  "basis": "provider answer",
+  "client_ms": 88,
+  "witness": {
+   "file": "read",
+   "started": 1798690570.6361034,
+   "ended": 1798690570.6380575,
+   "exit_code": 0
+  }
+ },
+ {
+  "scenario": "7 missing observation",
+  "case": "the connection is already down",
+  "tool_call": "1e898da37347933a",
+  "correlation_id": "48209aa3bd436367a5627a6562446b23-b2cb93ff18e05ba3",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": null,
+  "exit_code": null,
+  "error": "SandboxUnreachableException",
+  "http_status": null,
+  "message": "Request failed: error sending request for url (https://sandbox.e2b.app/process.Process/Start): client error (Connect): tunnel error: unexpected end of file: The sandbox could not be reached and its health probe failed too (Request failed: error sending request for url (https://sandbox.e2b.app/health",
+  "cause": "ConnectError",
+  "outcome": "unknown",
+  "basis": "none",
+  "client_ms": 1716,
+  "witness": {
+   "file": "none"
+  }
+ },
+ {
+  "scenario": "7 missing observation",
+  "case": "the run succeeds, the span is lost",
+  "tool_call": "0e51e384e3065e79",
+  "correlation_id": "f0188bff9dfef42e2f085aafff6334d3-a3d60cd1625ec4b8",
+  "sandbox_id": "i0krm8hhb5en32myuc2yr",
+  "pid": 1310,
+  "exit_code": 0,
+  "error": null,
+  "outcome": "success",
+  "basis": "provider answer",
+  "client_ms": 96,
+  "witness": {
+   "file": "read",
+   "started": 1798690570.7321815,
+   "ended": 1798690570.734692,
+   "exit_code": 0
+  }
+ }
+]

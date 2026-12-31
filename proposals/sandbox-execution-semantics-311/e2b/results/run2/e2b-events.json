@@ -1,0 +1,173 @@
+{
+ "inflkrout80go9votemxh": [
+  {
+   "type": "sandbox.lifecycle.created",
+   "timestamp": "2026-12-31T04:16:00.781610128Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:02.374636491Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:16.324948059Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:16.752743394Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:19.312118618Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:23.015675694Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:23.466713983Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:23.726025786Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:24.159953251Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:24.613490682Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:25.061751397Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:25.505349361Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:25.939269558Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:26.390688321Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:29.126358249Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:29.837448714Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:34.796619236Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:35.040236317Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:35.281787936Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:35.537589486Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:35.794782365Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:36.026055466Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:36.363081856Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:36.605345128Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:36.844731113Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:37.000875575Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:37.230673849Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.killed",
+   "timestamp": "2026-12-31T04:16:37.396452669Z",
+   "kill_reason": "request"
+  }
+ ],
+ "imj2kn1f0eja17ysi5ewr": [
+  {
+   "type": "sandbox.lifecycle.created",
+   "timestamp": "2026-12-31T04:16:02.750539962Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.killed",
+   "timestamp": "2026-12-31T04:16:08.760786883Z",
+   "kill_reason": "timeout"
+  }
+ ],
+ "iuf2s4i5tupdpainbh60l": [
+  {
+   "type": "sandbox.lifecycle.created",
+   "timestamp": "2026-12-31T04:16:12.339080778Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.updated",
+   "timestamp": "2026-12-31T04:16:12.611096431Z",
+   "kill_reason": null
+  },
+  {
+   "type": "sandbox.lifecycle.killed",
+   "timestamp": "2026-12-31T04:16:12.880437911Z",
+   "kill_reason": "request"
+  }
+ ]
+}

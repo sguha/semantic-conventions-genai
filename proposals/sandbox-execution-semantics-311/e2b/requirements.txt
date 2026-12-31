@@ -1,0 +1,2 @@
+e2b==2.68.0
+opentelemetry-sdk==1.46.2
