@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "case": "the answer arrives (control)",
+   "container": "26bf078ffbc2",
+   "exit_code": 0,
+   "stdout": "charged once\n",
+   "worker_a": "answer",
+   "a_waited_ms": 144,
+   "file": "begin end",
+   "asked_ms": 1,
+   "worker_b": "nothing lost",
+   "next_call_reads": "begin end"
+  },
+  {
+   "case": "the run finishes, its answer is lost",
+   "container": "0cb2a5902b78",
+   "exit_code": 0,
+   "stdout": "charged once\n",
+   "worker_a": "TransportError, may have run",
+   "a_waited_ms": 143,
+   "file": "begin end",
+   "asked_ms": 1,
+   "worker_b": "answered",
+   "lost_record_sha256": "8e67b59d123c3262ef44fae718bd92ddc4dd56e86a36dd60ab4adefaa132d29a",
+   "next_call_reads": "begin end"
+  },
+  {
+   "case": "the run fails with 7, its answer is lost",
+   "container": "ab2f6a279f9f",
+   "exit_code": 7,
+   "stdout": "charged once\n",
+   "worker_a": "TransportError, may have run",
+   "a_waited_ms": 188,
+   "file": "begin end",
+   "asked_ms": 1,
+   "worker_b": "answered",
+   "lost_record_sha256": "2110b4650d7f9acee96f156dd86da25664bc1e1b8a8e66127f184e68b0d08716",
+   "next_call_reads": "begin end"
+  },
+  {
+   "case": "the client stops waiting (1 s)",
+   "container": "8887d47afc0d",
+   "exit_code": null,
+   "stdout": null,
+   "worker_a": "RequestTimeoutError, may have run",
+   "a_waited_ms": 1001,
+   "file": "begin",
+   "asked_ms": 1,
+   "worker_b": "unanswered: canceled",
+   "lost_record_sha256": "23888088730ddd72a84ab19fda17ec141223f688bc4159b1e446fa2d934356dc",
+   "next_call_reads": "begin"
+  },
+  {
+   "case": "the daemon is killed mid-run",
+   "container": "9c6f86ca3d78",
+   "exit_code": null,
+   "stdout": null,
+   "worker_a": "TransportError, may have run",
+   "a_waited_ms": 197,
+   "file": "begin end",
+   "worker_b": "refused: not_found"
+  }
+ ],
+ "answers_dropped": [
+  {
+   "status": 200,
+   "bytes": 1214
+  },
+  {
+   "status": 200,
+   "bytes": 1228
+  }
+ ],
+ "faults": []
+}

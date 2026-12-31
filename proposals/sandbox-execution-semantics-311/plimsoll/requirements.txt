@@ -1,0 +1,2 @@
+plimsoll-client==0.39.1
+opentelemetry-sdk==1.46.2

@@ -1,0 +1,884 @@
+{
+ "exported": [
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x11f07fbe285981b086d99aee0daad46c",
+    "span_id": "0x4d7d2f081b42ba36",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x7efe462da1f778bb",
+   "start_time": "2026-12-31T03:49:47.998755Z",
+   "end_time": "2026-12-31T03:49:48.270885Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "success",
+    "experiment.sandbox.basis": "provider answer",
+    "experiment.sandbox.record_sha256": "5853fca67effecf5f4d1a500e08fa6e8e2a8b10709d7d152ce893c5212e01698",
+    "experiment.sandbox.provider_ms": 260,
+    "experiment.sandbox.client_ms": 272,
+    "process.exit.code": 0
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x11f07fbe285981b086d99aee0daad46c",
+    "span_id": "0x7efe462da1f778bb",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:47.998713Z",
+   "end_time": "2026-12-31T03:49:48.270925Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "prints a line",
+    "experiment.sandbox.scenario": "1 success"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0xee2ed14af9b01bbe30e3c55ea94b60ee",
+    "span_id": "0x3cb8681987f31b21",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x841668333a8277f9",
+   "start_time": "2026-12-31T03:49:48.271124Z",
+   "end_time": "2026-12-31T03:49:48.603956Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "nonzero_exit",
+    "experiment.sandbox.basis": "provider answer",
+    "experiment.sandbox.record_sha256": "13c94f893cf81a32976694e5da40dcc61501495ca5eaeab2dafcbcb021bcb4f8",
+    "experiment.sandbox.provider_ms": 258,
+    "experiment.sandbox.client_ms": 333,
+    "process.exit.code": 7,
+    "error.type": "nonzero_exit"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0xee2ed14af9b01bbe30e3c55ea94b60ee",
+    "span_id": "0x841668333a8277f9",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:48.270988Z",
+   "end_time": "2026-12-31T03:49:48.603982Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "exits 7",
+    "experiment.sandbox.scenario": "2 nonzero exit"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x498c84e560ecbd35389dbceccc3b9433",
+    "span_id": "0x788ad3ae3e0872b2",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x6c378a0cf0126e7f",
+   "start_time": "2026-12-31T03:49:48.604059Z",
+   "end_time": "2026-12-31T03:49:49.778553Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "timed_out",
+    "experiment.sandbox.basis": "provider answer",
+    "experiment.sandbox.record_sha256": "ad4275d963508a4ad7c55d3884a31b75340ca93c0dafc021cef6ee50d3e20521",
+    "experiment.sandbox.provider_ms": 1001,
+    "experiment.sandbox.client_ms": 1174,
+    "process.exit.code": 124,
+    "error.type": "timed_out"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x498c84e560ecbd35389dbceccc3b9433",
+    "span_id": "0x6c378a0cf0126e7f",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:48.604038Z",
+   "end_time": "2026-12-31T03:49:49.778579Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "the sandbox's own limit (1 s)",
+    "experiment.sandbox.scenario": "3 timeout"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x98e45ae082a857e5ee4c4083fede151d",
+    "span_id": "0xc2eae9a8dfdd411c",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x962314933f9c41fa",
+   "start_time": "2026-12-31T03:49:49.778657Z",
+   "end_time": "2026-12-31T03:49:50.779346Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "unknown",
+    "experiment.sandbox.basis": "none",
+    "experiment.sandbox.client_ms": 1001,
+    "error.type": "RequestTimeoutError"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x98e45ae082a857e5ee4c4083fede151d",
+    "span_id": "0x962314933f9c41fa",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:49.778637Z",
+   "end_time": "2026-12-31T03:49:50.779375Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "the client stops waiting (1 s)",
+    "experiment.sandbox.scenario": "3 timeout"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0xca7da625e85377217f9d5b831624b8d5",
+    "span_id": "0xde15dc0147079610",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x548ead80835bc425",
+   "start_time": "2026-12-31T03:49:50.779459Z",
+   "end_time": "2026-12-31T03:49:50.780680Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "refused_before_dispatch",
+    "experiment.sandbox.basis": "provider refusal mark",
+    "experiment.sandbox.client_ms": 1,
+    "experiment.sandbox.reason": "isolation",
+    "error.type": "InsufficientIsolationError"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0xca7da625e85377217f9d5b831624b8d5",
+    "span_id": "0x548ead80835bc425",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:50.779437Z",
+   "end_time": "2026-12-31T03:49:50.780700Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "asks for a VM, daemon has containers",
+    "experiment.sandbox.scenario": "4 refused before dispatch"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x96fd418b3980b3b730728e85c8cb25cb",
+    "span_id": "0x94848fafcfca8d9b",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x7aaeec14dd73f770",
+   "start_time": "2026-12-31T03:49:50.780764Z",
+   "end_time": "2026-12-31T03:49:50.780828Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "refused_before_dispatch",
+    "experiment.sandbox.basis": "client: request never sent",
+    "experiment.sandbox.client_ms": 0,
+    "experiment.sandbox.reason": "request",
+    "error.type": "InvalidRequestError"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x96fd418b3980b3b730728e85c8cb25cb",
+    "span_id": "0x7aaeec14dd73f770",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:50.780745Z",
+   "end_time": "2026-12-31T03:49:50.780835Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "bad request caught by the client",
+    "experiment.sandbox.scenario": "4 refused before dispatch"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x6a95c10cd6c933a4c1e7e983cc09ece8",
+    "span_id": "0x5b2665255cb48c3f",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0xcc37384e750f118f",
+   "start_time": "2026-12-31T03:49:51.326892Z",
+   "end_time": "2026-12-31T03:49:51.328114Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "refused_before_dispatch",
+    "experiment.sandbox.basis": "provider refusal mark",
+    "experiment.sandbox.client_ms": 1,
+    "experiment.sandbox.reason": "capacity",
+    "error.type": "AtCapacityError"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0xbfc1fa17fe7b03bd449c490b7647b01f",
+    "span_id": "0x84bd7529b3e80532",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x6b341d8531037e79",
+   "start_time": "2026-12-31T03:49:50.781060Z",
+   "end_time": "2026-12-31T03:49:53.899124Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "success",
+    "experiment.sandbox.basis": "provider answer",
+    "experiment.sandbox.record_sha256": "a93a68c76ae431b68315edf5e1943fa527648690d3f0996309858a706634bc7d",
+    "experiment.sandbox.provider_ms": 2771,
+    "experiment.sandbox.client_ms": 3118,
+    "process.exit.code": 0
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0xbfc1fa17fe7b03bd449c490b7647b01f",
+    "span_id": "0x6b341d8531037e79",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:50.781038Z",
+   "end_time": "2026-12-31T03:49:53.899151Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "holds the only place",
+    "experiment.sandbox.scenario": "4 refused before dispatch"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x6a95c10cd6c933a4c1e7e983cc09ece8",
+    "span_id": "0x9e73012c195efec0",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0xcc37384e750f118f",
+   "start_time": "2026-12-31T03:49:53.899288Z",
+   "end_time": "2026-12-31T03:49:54.172669Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "success",
+    "experiment.sandbox.basis": "provider answer",
+    "experiment.sandbox.record_sha256": "bcdf614d9841a94e44526407092c668e201f52efd0b6996422c119faf4338900",
+    "experiment.sandbox.provider_ms": 271,
+    "experiment.sandbox.client_ms": 273,
+    "process.exit.code": 0
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x6a95c10cd6c933a4c1e7e983cc09ece8",
+    "span_id": "0xc769bc14e43b91c2",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0xcc37384e750f118f",
+   "start_time": "2026-12-31T03:49:54.172738Z",
+   "end_time": "2026-12-31T03:49:54.426982Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "success",
+    "experiment.sandbox.basis": "provider answer",
+    "experiment.sandbox.record_sha256": "29f8fe545a97ec3df11e92c4f512f09828087c44b9d28c3839f5aa19be460ba9",
+    "experiment.sandbox.provider_ms": 252,
+    "experiment.sandbox.client_ms": 254,
+    "process.exit.code": 0
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x6a95c10cd6c933a4c1e7e983cc09ece8",
+    "span_id": "0xcc37384e750f118f",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:51.326864Z",
+   "end_time": "2026-12-31T03:49:54.427011Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "refused, again, twice",
+    "experiment.sandbox.scenario": "6 several executions"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x88fe548bbc2483dc52f6e0521ecafc6a",
+    "span_id": "0x46a5cc02b6159876",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0xb5d285bdc5b08339",
+   "start_time": "2026-12-31T03:49:54.427369Z",
+   "end_time": "2026-12-31T03:49:55.411697Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "unknown",
+    "experiment.sandbox.basis": "none",
+    "experiment.sandbox.client_ms": 984,
+    "error.type": "TransportError"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x88fe548bbc2483dc52f6e0521ecafc6a",
+    "span_id": "0xb5d285bdc5b08339",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:54.427345Z",
+   "end_time": "2026-12-31T03:49:55.411726Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "the daemon is killed mid-run",
+    "experiment.sandbox.scenario": "5 interrupted after dispatch"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x9538300e2fc1006f91a7ebe73df58d08",
+    "span_id": "0xf547004765303cb5",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0xdc051875bc9603e9",
+   "start_time": "2026-12-31T03:49:55.412184Z",
+   "end_time": "2026-12-31T03:49:56.020808Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "unknown",
+    "experiment.sandbox.basis": "none",
+    "experiment.sandbox.client_ms": 609,
+    "error.type": "TransportError"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x9538300e2fc1006f91a7ebe73df58d08",
+    "span_id": "0xdc051875bc9603e9",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:55.412155Z",
+   "end_time": "2026-12-31T03:49:56.020836Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "the run finishes, its answer is lost",
+    "experiment.sandbox.scenario": "5 interrupted after dispatch"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x5d4d66919c6b4fd4dbbb7863e14297c9",
+    "span_id": "0xf0515b8c3f6bee5a",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0x2075106d0ee7f1ae",
+   "start_time": "2026-12-31T03:49:56.272457Z",
+   "end_time": "2026-12-31T03:49:56.273004Z",
+   "status": {
+    "status_code": "ERROR"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "refused_before_dispatch",
+    "experiment.sandbox.basis": "client: request never sent",
+    "experiment.sandbox.client_ms": 1,
+    "experiment.sandbox.reason": "environment",
+    "error.type": "TransportError"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x5d4d66919c6b4fd4dbbb7863e14297c9",
+    "span_id": "0x2075106d0ee7f1ae",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:56.272438Z",
+   "end_time": "2026-12-31T03:49:56.273018Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "no daemon answers at all",
+    "experiment.sandbox.scenario": "7 missing observation"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  }
+ ],
+ "refused_by_the_dead_exporter": [
+  {
+   "name": "sandbox execution",
+   "context": {
+    "trace_id": "0x941f1f82ac830ac3c2920c8f0d677ba6",
+    "span_id": "0x5d76d6dae5000b43",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.CLIENT",
+   "parent_id": "0xed39c9f56b677106",
+   "start_time": "2026-12-31T03:49:56.021336Z",
+   "end_time": "2026-12-31T03:49:56.272135Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "experiment.sandbox.outcome": "success",
+    "experiment.sandbox.basis": "provider answer",
+    "experiment.sandbox.record_sha256": "7f1bbbf5ec60a78580856fbd9f995e9b21cfa05f5039058498f1227e8cc126f9",
+    "experiment.sandbox.provider_ms": 249,
+    "experiment.sandbox.client_ms": 251,
+    "process.exit.code": 0
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  },
+  {
+   "name": "execute_tool run_code",
+   "context": {
+    "trace_id": "0x941f1f82ac830ac3c2920c8f0d677ba6",
+    "span_id": "0xed39c9f56b677106",
+    "trace_state": "[]"
+   },
+   "kind": "SpanKind.INTERNAL",
+   "parent_id": null,
+   "start_time": "2026-12-31T03:49:56.021314Z",
+   "end_time": "2026-12-31T03:49:56.272326Z",
+   "status": {
+    "status_code": "UNSET"
+   },
+   "attributes": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "run_code",
+    "experiment.sandbox.tool_call": "the run succeeds, the span is lost",
+    "experiment.sandbox.scenario": "7 missing observation"
+   },
+   "events": [],
+   "links": [],
+   "resource": {
+    "attributes": {
+     "telemetry.sdk.language": "python",
+     "telemetry.sdk.name": "opentelemetry",
+     "telemetry.sdk.version": "1.46.2",
+     "service.instance.id": "d5d00c25-4fc7-42ed-bde2-c50cec9ea9ae",
+     "service.name": "unknown_service:python"
+    },
+    "schema_url": ""
+   }
+  }
+ ]
+}

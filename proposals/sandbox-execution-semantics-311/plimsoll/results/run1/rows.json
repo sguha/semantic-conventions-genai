@@ -1,0 +1,548 @@
+[
+ {
+  "scenario": "1 success",
+  "case": "prints a line",
+  "tool_call": "7efe462da1f778bb",
+  "correlation_id": "11f07fbe285981b086d99aee0daad46c-4d7d2f081b42ba36",
+  "record_sha256": "5853fca67effecf5f4d1a500e08fa6e8e2a8b10709d7d152ce893c5212e01698",
+  "exit_code": 0,
+  "provider_ms": 260,
+  "began": 1798688987.9987655,
+  "outcome": "success",
+  "basis": "provider answer",
+  "request_sha256": "c9de517b74a4cd1c55162c22fa756fddc7a6b0a720ad58b6525cc6d3c5e6f3e6",
+  "software": "oci-manifest:linux/amd64@sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975",
+  "isolation": "container",
+  "error": null,
+  "client_ms": 272,
+  "ended": 1798688988.2708492,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:48.269879546-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 17,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 260,
+    "trace_id": "11f07fbe285981b086d99aee0daad46c-4d7d2f081b42ba36"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-adcf17d2b532d474",
+    "started": 1798688988.1559117,
+    "killed": null,
+    "ended": 1798688988.1996863,
+    "exit_code": 0
+   }
+  ]
+ },
+ {
+  "scenario": "2 nonzero exit",
+  "case": "exits 7",
+  "tool_call": "841668333a8277f9",
+  "correlation_id": "ee2ed14af9b01bbe30e3c55ea94b60ee-3cb8681987f31b21",
+  "record_sha256": "13c94f893cf81a32976694e5da40dcc61501495ca5eaeab2dafcbcb021bcb4f8",
+  "exit_code": 7,
+  "provider_ms": 258,
+  "began": 1798688988.2711353,
+  "outcome": "nonzero_exit",
+  "basis": "provider answer",
+  "request_sha256": "1fc17beae41025bac7274ac29e998c16f41ea4833dde244554f1908b5d9ca296",
+  "software": "oci-manifest:linux/amd64@sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975",
+  "isolation": "container",
+  "error": null,
+  "client_ms": 333,
+  "ended": 1798688988.6039202,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:48.60320124-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 15,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 7,
+    "timed_out": false,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 258,
+    "trace_id": "ee2ed14af9b01bbe30e3c55ea94b60ee-3cb8681987f31b21"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-9655682499d64126",
+    "started": 1798688988.4229636,
+    "killed": null,
+    "ended": 1798688988.463572,
+    "exit_code": 7
+   }
+  ]
+ },
+ {
+  "scenario": "3 timeout",
+  "case": "the sandbox's own limit (1 s)",
+  "tool_call": "6c378a0cf0126e7f",
+  "correlation_id": "498c84e560ecbd35389dbceccc3b9433-788ad3ae3e0872b2",
+  "record_sha256": "ad4275d963508a4ad7c55d3884a31b75340ca93c0dafc021cef6ee50d3e20521",
+  "exit_code": 124,
+  "provider_ms": 1001,
+  "began": 1798688988.6040664,
+  "outcome": "timed_out",
+  "basis": "provider answer",
+  "request_sha256": "da5010571a5c0b87f3bffb70321a692fa4a5e3c7b9e0991324cbeb6a4c27f007",
+  "software": "oci-manifest:linux/amd64@sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975",
+  "isolation": "container",
+  "error": null,
+  "client_ms": 1174,
+  "ended": 1798688989.7785182,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:49.77779336-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 64,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 124,
+    "timed_out": true,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 1001,
+    "trace_id": "498c84e560ecbd35389dbceccc3b9433-788ad3ae3e0872b2"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-b74839bca3f9bd52",
+    "started": 1798688988.7602181,
+    "killed": 1798688989.6877532,
+    "ended": 1798688989.711494,
+    "exit_code": 137
+   }
+  ]
+ },
+ {
+  "scenario": "3 timeout",
+  "case": "the client stops waiting (1 s)",
+  "tool_call": "962314933f9c41fa",
+  "correlation_id": "98e45ae082a857e5ee4c4083fede151d-c2eae9a8dfdd411c",
+  "record_sha256": null,
+  "exit_code": null,
+  "provider_ms": null,
+  "began": 1798688989.7786644,
+  "outcome": "unknown",
+  "basis": "none",
+  "reason": null,
+  "error": "RequestTimeoutError",
+  "code": "deadline_exceeded",
+  "client_ms": 1001,
+  "ended": 1798688990.7793138,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:50.947961447-08:00",
+    "level": "ERROR",
+    "msg": "code run failed",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 63,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "duration_ms": 1168,
+    "error": "context canceled",
+    "trace_id": "98e45ae082a857e5ee4c4083fede151d-c2eae9a8dfdd411c"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-00a214c663c53a3c",
+    "started": 1798688990.2553885,
+    "killed": 1798688990.855524,
+    "ended": 1798688990.879345,
+    "exit_code": 137
+   }
+  ]
+ },
+ {
+  "scenario": "4 refused before dispatch",
+  "case": "asks for a VM, daemon has containers",
+  "tool_call": "548ead80835bc425",
+  "correlation_id": "ca7da625e85377217f9d5b831624b8d5-de15dc0147079610",
+  "record_sha256": null,
+  "exit_code": null,
+  "provider_ms": null,
+  "began": 1798688990.7794669,
+  "outcome": "refused_before_dispatch",
+  "basis": "provider refusal mark",
+  "reason": "isolation",
+  "error": "InsufficientIsolationError",
+  "code": "failed_precondition",
+  "client_ms": 1,
+  "ended": 1798688990.78066,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:50.780248505-08:00",
+    "level": "WARN",
+    "msg": "call refused before it ran",
+    "caller": "anon",
+    "procedure": "/plimsoll.v1.SandboxService/Run",
+    "code": "failed_precondition",
+    "reason": "isolation",
+    "refused": 1,
+    "window": "30s",
+    "trace_id": "ca7da625e85377217f9d5b831624b8d5-de15dc0147079610"
+   }
+  ],
+  "containers": []
+ },
+ {
+  "scenario": "4 refused before dispatch",
+  "case": "bad request caught by the client",
+  "tool_call": "7aaeec14dd73f770",
+  "correlation_id": "96fd418b3980b3b730728e85c8cb25cb-94848fafcfca8d9b",
+  "record_sha256": null,
+  "exit_code": null,
+  "provider_ms": null,
+  "began": 1798688990.78077,
+  "outcome": "refused_before_dispatch",
+  "basis": "client: request never sent",
+  "reason": "request",
+  "error": "InvalidRequestError",
+  "code": "invalid_argument",
+  "client_ms": 0,
+  "ended": 1798688990.78082,
+  "daemon_log": [],
+  "containers": []
+ },
+ {
+  "scenario": "4 refused before dispatch",
+  "case": "no free place",
+  "tool_call": "cc37384e750f118f",
+  "correlation_id": "6a95c10cd6c933a4c1e7e983cc09ece8-5b2665255cb48c3f",
+  "record_sha256": null,
+  "exit_code": null,
+  "provider_ms": null,
+  "began": 1798688991.3269005,
+  "outcome": "refused_before_dispatch",
+  "basis": "provider refusal mark",
+  "reason": "capacity",
+  "error": "AtCapacityError",
+  "code": "resource_exhausted",
+  "client_ms": 1,
+  "ended": 1798688991.3280923,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:51.32772807-08:00",
+    "level": "WARN",
+    "msg": "call refused before it ran",
+    "caller": "anon",
+    "procedure": "/plimsoll.v1.SandboxService/Run",
+    "code": "resource_exhausted",
+    "reason": "capacity",
+    "refused": 1,
+    "window": "30s",
+    "trace_id": "6a95c10cd6c933a4c1e7e983cc09ece8-5b2665255cb48c3f"
+   }
+  ],
+  "containers": []
+ },
+ {
+  "scenario": "4 refused before dispatch",
+  "case": "holds the only place",
+  "tool_call": "6b341d8531037e79",
+  "correlation_id": "bfc1fa17fe7b03bd449c490b7647b01f-84bd7529b3e80532",
+  "record_sha256": "a93a68c76ae431b68315edf5e1943fa527648690d3f0996309858a706634bc7d",
+  "exit_code": 0,
+  "provider_ms": 2771,
+  "began": 1798688990.7810662,
+  "outcome": "success",
+  "basis": "provider answer",
+  "request_sha256": "3c2305e61ed478e13f67cd5f0421f4adddcc4125ece4ad4f5d08193b37516323",
+  "software": "oci-manifest:linux/amd64@sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975",
+  "isolation": "container",
+  "error": null,
+  "client_ms": 3118,
+  "ended": 1798688993.8991013,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:53.898193888-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 63,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 2771,
+    "trace_id": "bfc1fa17fe7b03bd449c490b7647b01f-84bd7529b3e80532"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-01696d2f41a1b72f",
+    "started": 1798688991.2751825,
+    "killed": null,
+    "ended": 1798688993.82704,
+    "exit_code": 0
+   }
+  ]
+ },
+ {
+  "scenario": "6 several executions",
+  "case": "same request sent again after the refusal",
+  "tool_call": "cc37384e750f118f",
+  "correlation_id": "6a95c10cd6c933a4c1e7e983cc09ece8-9e73012c195efec0",
+  "record_sha256": "bcdf614d9841a94e44526407092c668e201f52efd0b6996422c119faf4338900",
+  "exit_code": 0,
+  "provider_ms": 271,
+  "began": 1798688993.8993058,
+  "outcome": "success",
+  "basis": "provider answer",
+  "request_sha256": "254c7d20dede1f7f6a3345bfe3acb5fb447a96dca155af34e08a9cac59478125",
+  "software": "oci-manifest:linux/amd64@sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975",
+  "isolation": "container",
+  "error": null,
+  "client_ms": 273,
+  "ended": 1798688994.1726477,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:54.172027429-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 20,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 271,
+    "trace_id": "6a95c10cd6c933a4c1e7e983cc09ece8-9e73012c195efec0"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-3c70cba8f1d31d7d",
+    "started": 1798688994.057606,
+    "killed": null,
+    "ended": 1798688994.1017816,
+    "exit_code": 0
+   }
+  ]
+ },
+ {
+  "scenario": "6 several executions",
+  "case": "same request a second time on purpose",
+  "tool_call": "cc37384e750f118f",
+  "correlation_id": "6a95c10cd6c933a4c1e7e983cc09ece8-c769bc14e43b91c2",
+  "record_sha256": "29f8fe545a97ec3df11e92c4f512f09828087c44b9d28c3839f5aa19be460ba9",
+  "exit_code": 0,
+  "provider_ms": 252,
+  "began": 1798688994.172747,
+  "outcome": "success",
+  "basis": "provider answer",
+  "request_sha256": "254c7d20dede1f7f6a3345bfe3acb5fb447a96dca155af34e08a9cac59478125",
+  "software": "oci-manifest:linux/amd64@sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975",
+  "isolation": "container",
+  "error": null,
+  "client_ms": 254,
+  "ended": 1798688994.4269607,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:54.426215684-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 20,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 252,
+    "trace_id": "6a95c10cd6c933a4c1e7e983cc09ece8-c769bc14e43b91c2"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-5c5224e0547dd3ae",
+    "started": 1798688994.3158467,
+    "killed": null,
+    "ended": 1798688994.357867,
+    "exit_code": 0
+   }
+  ]
+ },
+ {
+  "scenario": "5 interrupted after dispatch",
+  "case": "the daemon is killed mid-run",
+  "tool_call": "b5d285bdc5b08339",
+  "correlation_id": "88fe548bbc2483dc52f6e0521ecafc6a-46a5cc02b6159876",
+  "record_sha256": null,
+  "exit_code": null,
+  "provider_ms": null,
+  "began": 1798688994.427377,
+  "outcome": "unknown",
+  "basis": "none",
+  "reason": null,
+  "error": "TransportError",
+  "code": "unavailable",
+  "client_ms": 984,
+  "ended": 1798688995.4116633,
+  "daemon_log": [],
+  "containers": [
+   {
+    "name": "crsbx-556a4465b5efa53d",
+    "started": 1798688994.8947814,
+    "killed": null,
+    "ended": 1798688998.9449732,
+    "exit_code": 0
+   }
+  ]
+ },
+ {
+  "scenario": "5 interrupted after dispatch",
+  "case": "the run finishes, its answer is lost",
+  "tool_call": "dc051875bc9603e9",
+  "correlation_id": "9538300e2fc1006f91a7ebe73df58d08-f547004765303cb5",
+  "record_sha256": null,
+  "exit_code": null,
+  "provider_ms": null,
+  "began": 1798688995.4121935,
+  "outcome": "unknown",
+  "basis": "none",
+  "reason": null,
+  "error": "TransportError",
+  "code": "unavailable",
+  "client_ms": 609,
+  "ended": 1798688996.0207736,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:56.020048255-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 17,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 263,
+    "trace_id": "9538300e2fc1006f91a7ebe73df58d08-f547004765303cb5"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-05311792ed11c22c",
+    "started": 1798688995.908533,
+    "killed": null,
+    "ended": 1798688995.9494028,
+    "exit_code": 0
+   }
+  ]
+ },
+ {
+  "scenario": "7 missing observation",
+  "case": "no daemon answers at all",
+  "tool_call": "2075106d0ee7f1ae",
+  "correlation_id": "5d4d66919c6b4fd4dbbb7863e14297c9-f0515b8c3f6bee5a",
+  "record_sha256": null,
+  "exit_code": null,
+  "provider_ms": null,
+  "began": 1798688996.272463,
+  "outcome": "refused_before_dispatch",
+  "basis": "client: request never sent",
+  "reason": "environment",
+  "error": "TransportError",
+  "code": "unavailable",
+  "client_ms": 1,
+  "ended": 1798688996.272987,
+  "daemon_log": [],
+  "containers": []
+ },
+ {
+  "scenario": "7 missing observation",
+  "case": "the run succeeds, the span is lost",
+  "tool_call": "ed39c9f56b677106",
+  "correlation_id": "941f1f82ac830ac3c2920c8f0d677ba6-5d76d6dae5000b43",
+  "record_sha256": "7f1bbbf5ec60a78580856fbd9f995e9b21cfa05f5039058498f1227e8cc126f9",
+  "exit_code": 0,
+  "provider_ms": 249,
+  "began": 1798688996.0213425,
+  "outcome": "success",
+  "basis": "provider answer",
+  "request_sha256": "c9de517b74a4cd1c55162c22fa756fddc7a6b0a720ad58b6525cc6d3c5e6f3e6",
+  "software": "oci-manifest:linux/amd64@sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975",
+  "isolation": "container",
+  "error": null,
+  "client_ms": 251,
+  "ended": 1798688996.2721136,
+  "daemon_log": [
+   {
+    "time": "2026-12-30T19:49:56.271373317-08:00",
+    "level": "INFO",
+    "msg": "code run",
+    "op": "javascript",
+    "caller": "anon",
+    "code_bytes": 17,
+    "grant_profile": "",
+    "sandbox": "docker",
+    "isolation": "container",
+    "policy": "seccomp:docker-default guest-guard:sha256:fb652840e0e18b6aa57da55809f57364f3bdcbc63429a982faae8186a21ab653",
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "duration_ms": 249,
+    "trace_id": "941f1f82ac830ac3c2920c8f0d677ba6-5d76d6dae5000b43"
+   }
+  ],
+  "containers": [
+   {
+    "name": "crsbx-e1517197f0e5d35f",
+    "started": 1798688996.1589801,
+    "killed": null,
+    "ended": 1798688996.202242,
+    "exit_code": 0
+   }
+  ]
+ }
+]

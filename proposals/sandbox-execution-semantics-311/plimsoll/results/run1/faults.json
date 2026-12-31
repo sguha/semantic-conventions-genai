@@ -1,0 +1,8 @@
+{
+ "daemon_killed": 1798688995.409889,
+ "answer_dropped": {
+  "status": 200,
+  "bytes": 1096
+ },
+ "faults": []
+}
